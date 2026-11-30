@@ -6,6 +6,6 @@ Symplist reads your email and chats, finds everything that needs doing, and orga
 
 ## Download
 
-Get the latest **Setup.exe** from [Releases](https://github.com/symplist-io/Releases/releases/latest) and run it. Symplist installs for you alone (no administrator needed) and keeps itself up to date.
+Get the latest **Setup.exe** from [Releases](https://github.com/symplist-io/Releases/releases/latest) and run it. Symplist installs for you alone (no administrator needed).
 
 Windows 10 or later.
